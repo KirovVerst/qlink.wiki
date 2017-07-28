@@ -1,1 +1,1 @@
-Welcome to the record_linkage wiki!
+Welcome to the > qlink wiki!
